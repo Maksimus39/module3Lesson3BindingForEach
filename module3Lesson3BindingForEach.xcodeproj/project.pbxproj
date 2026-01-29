@@ -10,9 +10,22 @@
 		858DF0022F2B4D1900345D79 /* module3Lesson3BindingForEach.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = module3Lesson3BindingForEach.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		858DF0122F2B4D6A00345D79 /* Exceptions for "module3Lesson3BindingForEach" folder in "module3Lesson3BindingForEach" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 858DF0012F2B4D1900345D79 /* module3Lesson3BindingForEach */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		858DF0042F2B4D1900345D79 /* module3Lesson3BindingForEach */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				858DF0122F2B4D6A00345D79 /* Exceptions for "module3Lesson3BindingForEach" folder in "module3Lesson3BindingForEach" target */,
+			);
 			path = module3Lesson3BindingForEach;
 			sourceTree = "<group>";
 		};
@@ -256,6 +269,7 @@
 				DEVELOPMENT_TEAM = XM32JTXJC3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = module3Lesson3BindingForEach/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +302,7 @@
 				DEVELOPMENT_TEAM = XM32JTXJC3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = module3Lesson3BindingForEach/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
